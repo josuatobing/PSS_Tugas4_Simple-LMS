@@ -1,0 +1,9 @@
+Django>=4.2
+psycopg2-binary
+python-dotenv
+django-ninja
+python-jose
+passlib[bcrypt]
+PyJWT
+djangorestframework-simplejwt
+django-cors-headers
